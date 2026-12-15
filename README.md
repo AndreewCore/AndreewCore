@@ -12,6 +12,7 @@
 
 </div>
 
+- **[larosinelda](https://github.com/AndreewCore/larosinelda)** — management system and promotional website for an ice cream shop, built for VibeThon 2026
 - **[cloth-to-go](https://github.com/AndreewCore/cloth-to-go)** — clothing rent system with loyalty points with a mobile app and a website
 - **[GoTutor](https://github.com/AndreewCore/GoTutor)** — webpage for learning the Go programming language using analysis via PLY.
 - **[Anomaly_Detection_in_Anonymized_Logs](https://github.com/AndreewCore/Anomaly_Detection_in_Anonymized_Logs)** — debian 13 environment log anomaly detection after IP supression
